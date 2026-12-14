@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Atlas · Enterprise Knowledge Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+  <aside>
+    <div class="brand">
+      <span class="logo"></span>Atlas<button
+        data-icon="panel-left"
+        aria-label="Toggle sidebar"
+        class="toggle"
+      ></button>
+    </div>
+    <button class="new" data-icon="plus" id="fresh">New chat</button>
+    <nav>
+      <button data-icon="messages-square" class="active" id="chat">
+        Assistant</button
+      ><button data-icon="library" id="library">
+        Knowledge base <small id="count"></small></button
+      ><button data-icon="bookmark" id="saved">Saved answers</button>
+    </nav>
+    <div class="recent">Recent chats</div>
+    <section id="historyList"></section>
+    <footer>
+      <button data-icon="circle-help" id="help">Help & resources</button>
+      <div class="user">
+        <b>AN</b>
+        <div>Anila<small>Personal workspace</small></div>
+      </div>
+    </footer>
+  </aside>
+  <main>
+    <canvas></canvas>
+    <header>
+      <button
+        data-icon="panel-left"
+        aria-label="Open sidebar"
+        class="toggle"
+      ></button
+      >Knowledge Assistant<span id="mode">Local search</span>
+    </header>
+    <article>
+      <div class="home">
+        <div class="logo"></div>
+        <h1>What would you like to know?</h1>
+        <p>Ask questions across your documents and get answers with sources.</p>
+      </div>
+      <div id="thread"></div>
+      <form>
+        <textarea
+          aria-label="Question"
+          placeholder="Ask a question about your documents…"
+          required
+          maxlength="2000"
+        ></textarea>
+        <div class="row">
+          <button
+            type="button"
+            data-icon="paperclip"
+            title="Add documents"
+            aria-label="Add documents"
+            id="attach"
+          ></button
+          ><button type="button" data-icon="layers" id="scope">
+            <span>All sources</span
+            ><img src="i/chevron-down.svg" alt="" /></button
+          ><button
+            id="send"
+            aria-label="Ask"
+            data-icon="send-horizontal"
+          ></button>
+        </div>
+      </form>
+      <div class="home suggestions">
+        <h3>Suggested questions</h3>
+        <div id="cards"></div>
+      </div>
+    </article>
+  </main>
+  <input type="file" hidden multiple accept=".pdf,.txt,.md" id="files" />
+  <dialog>
+    <button data-icon="x" aria-label="Close" id="closeDialog"></button>
+    <h2></h2>
+    <div id="body"></div>
+  </dialog>
+  <script src="scene.js"></script>
+  <script type="module" src="app.js"></script>
+</html>

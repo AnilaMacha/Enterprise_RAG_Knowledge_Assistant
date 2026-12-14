@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Employee Handbook.pdf",
+    "pages": [
+      "Employees can work remotely up to three days per week with manager approval. Submit remote work requests through the HR portal at least two business days in advance.",
+      "Full-time employees receive 20 days of paid time off per calendar year. Request PTO through the HR portal."
+    ]
+  },
+  {
+    "name": "Equipment Calibration SOP.pdf",
+    "pages": [
+      "Review the calibration due date and confirm the reference standard is current before starting.",
+      "To calibrate equipment, record the asset ID, compare readings against the certified standard, and log each result. Attach the calibration certificate and update the next due date. Isolate equipment that fails tolerance checks."
+    ]
+  },
+  {
+    "name": "IT Access Manual.md",
+    "pages": [
+      "To request software access, open the IT service portal, select Software Access, enter the application and business justification, then submit for manager approval.",
+      "For a password reset, use the self-service portal and confirm your identity with your registered device."
+    ]
+  },
+  {
+    "name": "Expense Policy.pdf",
+    "pages": [
+      "Submit expense reports within 30 days of travel. Attach itemized receipts for purchases over $25."
+    ]
+  },
+  {
+    "name": "Supplier Onboarding SOP.pdf",
+    "pages": [
+      "Supplier onboarding requires a signed vendor form, tax documentation and a procurement review."
+    ]
+  },
+  {
+    "name": "Quality Review Guide.txt",
+    "pages": [
+      "A deviation request requires a reason, affected part numbers, effective dates and a quality review before approval."
+    ]
+  }
+]
